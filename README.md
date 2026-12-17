@@ -1,10 +1,10 @@
 <div align="center">
 
-<!-- Warm Minimalist Header matching EncryptLite UI -->
+<!-- Warm Minimalist Header matching A Basic File Encryptor UI -->
 <br>
 
 <h1>
-  <img src="./assets/logo-header.svg" alt="EncryptLite" height="68">
+  <img src="./assets/logo-header.svg" alt="A Basic File Encryptor" height="68">
 </h1>
 
 <p>
@@ -21,8 +21,8 @@
 <br>
 
 <!-- Primary Action Button -->
-<a href="./EncryptLite.html">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_EncryptLite-37685e?style=for-the-badge&logoColor=white" alt="Download EncryptLite" height="42">
+<a href="./A%20Basic%20File%20Encryptor.html">
+  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_A_Basic_File_Encryptor-37685e?style=for-the-badge&logoColor=white" alt="Download A Basic File Encryptor" height="42">
 </a>
 
 <p>
@@ -40,7 +40,7 @@
 ### 1. File Vault Encryptor
 
 <p align="center">
-  <img src="./assets/image_1.png" alt="EncryptLite File Vault Encryptor Interface" width="100%">
+  <img src="./assets/image_1.png" alt="A Basic File Encryptor File Vault Encryptor Interface" width="100%">
 </p>
 
 * **AES-256-GCM File & Folder Encryption:** Locks single files or entire directory trees locally using `VAULT256` v2 with authenticated headers (GCM AAD) and backward compatibility for legacy v1 vaults.
@@ -52,7 +52,7 @@
 ### 2. Universal Checksum Verifier
 
 <p align="center">
-  <img src="./assets/image_2.png" alt="EncryptLite Checksum Verifier Interface" width="100%">
+  <img src="./assets/image_2.png" alt="A Basic File Encryptor Checksum Verifier Interface" width="100%">
 </p>
 
 * **18 Hash Algorithms:** Supports SHA-2, SHA-3/Keccak, BLAKE2b/2s/3, legacy MD5/SHA-1/RIPEMD-160, and fast checksums (CRC32, CRC32C, Adler-32, xxHash64, FNV-1a).
@@ -114,7 +114,7 @@ There is nothing to install and no sign-up required. Everything runs inside your
 
 **Copyright &copy; 2026 Gokul K L. All Rights Reserved.**
 
-EncryptLite is **free for personal, non-commercial, offline use**. Commercial use, selling, rebranding, or re-launching it under another name or website is not permitted without written permission. See the [LICENSE](./LICENSE) file for full details.
+A Basic File Encryptor is **free for personal, non-commercial, offline use**. Commercial use, selling, rebranding, or re-launching it under another name or website is not permitted without written permission. See the [LICENSE](./LICENSE) file for full details.
 
 <div align="center">
   <br>

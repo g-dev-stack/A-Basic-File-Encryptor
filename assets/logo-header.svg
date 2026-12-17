@@ -1,3 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 76" width="360" height="76" role="img" aria-label="EncryptLite">
-  <text x="50%" y="54" text-anchor="middle" font-family="'New York', 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif" font-style="italic" font-weight="500" font-size="54" letter-spacing="-0.8" fill="#f3ede4">EncryptLite</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 96" width="760" height="96" role="img" aria-label="A Basic File Encryptor">
+  <style>
+    .wordmark {
+      font-family: "New York", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 68px;
+      letter-spacing: -1px;
+      fill: #1f1c1a;
+    }
+    @media (prefers-color-scheme: dark) {
+      .wordmark {
+        fill: #f3ede4;
+      }
+    }
+  </style>
+  <text x="50%" y="68" text-anchor="middle" class="wordmark">A Basic File Encryptor</text>
 </svg>

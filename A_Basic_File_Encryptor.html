@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; worker-src blob:; connect-src 'none'; font-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none';" />
-  <title>EncryptLite — File Encryptor &amp; Checksum Verifier</title>
+  <title>A Basic File Encryptor — File Encryptor &amp; Checksum Verifier</title>
   <style>
     :root {
       --font-script: "New York", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
@@ -592,7 +592,7 @@
               <path d="M9.5 16l1.7 1.7 3.3-3.4"/>
             </svg>
           </div>
-          <span class="brand-title">EncryptLite</span>
+          <span class="brand-title">A Basic File Encryptor</span>
           <span class="brand-divider" aria-hidden="true"></span>
           <span class="brand-module">File Encryptor &amp; Checksum Verifier</span>
         </div>
@@ -620,7 +620,7 @@
     <div class="main-wrap">
       <!-- Primary Suite Switcher -->
       <div class="suite-nav-wrap">
-        <nav class="suite-nav" aria-label="EncryptLite Tools">
+        <nav class="suite-nav" aria-label="A Basic File Encryptor Tools">
           <button type="button" class="nav-tab active" data-panel="panel-vault">Encrypt / Decrypt Files</button>
           <button type="button" class="nav-tab" data-panel="panel-verify">Checksum Verifier</button>
           <button type="button" class="nav-tab" data-panel="panel-pgp">OpenPGP / GPG</button>
@@ -1180,8 +1180,9 @@
       </section>
 
       <footer class="footer-bar">
-        <span>ENCRYPTLITE · FILE ENCRYPTOR &amp; CHECKSUM VERIFIER · 100% OFFLINE</span>
+        <span>A BASIC FILE ENCRYPTOR · FILE ENCRYPTOR &amp; CHECKSUM VERIFIER · 100% OFFLINE</span>
         <span>CSP ENFORCED · ZERO TELEMETRY · ZERO STORAGE</span>
+        <span style="width:100%;text-align:center;margin-top:6px;opacity:0.78;">&copy; 2026 Gokul K L. All rights reserved. Personal, non-commercial use only.</span>
       </footer>
     </div>
   </div>
@@ -1278,12 +1279,12 @@
   <div id="aboutModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="aboutModalTitle">
     <div class="adw-dialog">
       <div class="dialog-header">
-        <span id="aboutModalTitle" class="dialog-title">About EncryptLite &amp; Offline Spec</span>
+        <span id="aboutModalTitle" class="dialog-title">About A Basic File Encryptor &amp; Offline Spec</span>
         <button type="button" id="closeAboutBtn" class="btn btn-sm">Close</button>
       </div>
       <div class="dialog-body">
         <p style="font-size:13px;line-height:1.55;">
-          <strong>EncryptLite</strong> is a single-file, zero-dependency, offline-first file encryptor and checksum verifier built to replace slow, ad-filled, telemetry-heavy websites.
+          <strong>A Basic File Encryptor</strong> is a single-file, zero-dependency, offline-first file encryptor and checksum verifier built to replace slow, ad-filled, telemetry-heavy websites.
         </p>
         <div class="spec-grid">
           <div class="spec-row"><span class="spec-label">Container Format</span><span class="spec-value">VAULT256 (v2 + AAD / reads v1)</span></div>
@@ -1291,7 +1292,7 @@
           <div class="spec-row"><span class="spec-label">Key Derivation</span><span class="spec-value">PBKDF2-SHA512 (1M–2M)</span></div>
           <div class="spec-row"><span class="spec-label">Network Policy</span><span class="spec-value">CSP connect-src 'none'</span></div>
           <div class="spec-row"><span class="spec-label">Storage</span><span class="spec-value">Zero cookies / localStorage</span></div>
-          <div class="spec-row"><span class="spec-label">Suggested License</span><span class="spec-value">MIT (Open Source)</span></div>
+          <div class="spec-row"><span class="spec-label">License / Rights</span><span class="spec-value">Copyright &copy; 2026 Gokul K L · Free for Personal Use</span></div>
         </div>
         <div class="pref-hint">
           <strong>Verify it's truly offline:</strong> Turn off Wi-Fi or open your browser DevTools → Network tab, then run any encryption or hash check. Zero requests will ever leave this page.
@@ -2905,7 +2906,7 @@
     function createCsprngKeyfile(attachAfter) {
       const keyBytes = new Uint8Array(512);
       crypto.getRandomValues(keyBytes);
-      const filename = "encryptlite-key-" + Date.now().toString(36) + ".key";
+      const filename = "a-basic-file-encryptor-key-" + Date.now().toString(36) + ".key";
       triggerDownload(new Blob([keyBytes], { type: "application/octet-stream" }), filename);
       if (attachAfter) {
         if (state.keyfile && state.keyfile.buffer) zeroize(state.keyfile.buffer);
@@ -3185,7 +3186,7 @@
         const out = await streamHashFile(state.mainFile, ["crc32"]);
         state.mainResults = Object.assign(state.mainResults || {}, out.results); renderMainResults();
       }
-      downloadText(`${state.mainFile.name}.sfv`, `; Generated by EncryptLite\n${state.mainFile.name} ${fmtHex(state.mainResults.crc32.hex)}\n`);
+      downloadText(`${state.mainFile.name}.sfv`, `; Generated by A Basic File Encryptor\n${state.mainFile.name} ${fmtHex(state.mainResults.crc32.hex)}\n`);
     });
     $("btnDlJson").addEventListener("click", () => {
       if (!state.mainResults || !state.mainFile) return;
@@ -3434,7 +3435,7 @@
       const ts = Math.floor(Date.now()/1000);
       const nM = mkMPI(b64uToU8(jwk.n)), eM = mkMPI(b64uToU8(jwk.e));
       const pkB = new Uint8Array(6+nM.length+eM.length); pkB[0]=4; pkB[1]=(ts>>>24)&0xff; pkB[2]=(ts>>>16)&0xff; pkB[3]=(ts>>>8)&0xff; pkB[4]=ts&0xff; pkB[5]=1; pkB.set(nM,6); pkB.set(eM,6+nM.length);
-      const p1 = mkPkt(6, pkB), p2 = mkPkt(13, new TextEncoder().encode("EncryptLite Demo <demo@offline.local>"));
+      const p1 = mkPkt(6, pkB), p2 = mkPkt(13, new TextEncoder().encode("A Basic File Encryptor Demo <demo@offline.local>"));
       const keyBlob = new Uint8Array(p1.length+p2.length); keyBlob.set(p1,0); keyBlob.set(p2,p1.length);
       const fpIn = new Uint8Array(3+pkB.length); fpIn[0]=0x99; fpIn[1]=(pkB.length>>8)&0xff; fpIn[2]=pkB.length&0xff; fpIn.set(pkB,3);
       const keyId = CryptoEngine.hashBytesSync("sha1", fpIn).subarray(12,20);
@@ -3799,4 +3800,5 @@
   })();
   </script>
 </body>
+<!-- Copyright (c) 2026 Gokul K L. All rights reserved. Personal, non-commercial use only. -->
 </html>
