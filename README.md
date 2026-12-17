@@ -21,7 +21,7 @@
 <br>
 
 <!-- Primary Action Button -->
-<a href="./A%20Basic%20File%20Encryptor.html">
+<a href="./A_Basic_File_Encryptor.html">
   <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_A_Basic_File_Encryptor-37685e?style=for-the-badge&logoColor=white" alt="Download A Basic File Encryptor" height="42">
 </a>
 
