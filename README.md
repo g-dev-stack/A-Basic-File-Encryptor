@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Warm Minimalist Header matching A Basic File Encryptor UI -->
+<!-- Google Material 3 Header matching A Basic File Encryptor UI -->
 <br>
 
 <h1>
@@ -11,18 +11,18 @@
   <strong>Fast, private file encryptor and checksum verifier right in your browser, with no uploads, no ads, and no telemetry.</strong>
 </p>
 
-<!-- Status Badges matching the app's pill tags -->
+<!-- Material 3 Pill Status Badges -->
 <p>
-  <img src="https://img.shields.io/badge/100%25_Local-No_Uploads-d9e8dc?style=for-the-badge&labelColor=e8f2ea&color=2d5a3c" alt="100% Local">
-  <img src="https://img.shields.io/badge/Zero_Telemetry-CSP_Enforced-f5e6e0?style=for-the-badge&labelColor=faf2ef&color=8c4a32" alt="Zero Telemetry">
-  <img src="https://img.shields.io/badge/Single_HTML-Offline_Ready-eceae4?style=for-the-badge&labelColor=f5f4f0&color=4a4843" alt="Single HTML File">
+  <img src="./assets/badge-local.svg" alt="100% Local: No Uploads" height="32">
+  <img src="./assets/badge-telemetry.svg" alt="Zero Telemetry: CSP Enforced" height="32">
+  <img src="./assets/badge-offline.svg" alt="Single HTML: Offline Ready" height="32">
 </p>
 
 <br>
 
-<!-- Primary Action Button -->
+<!-- Primary Action Button (Material 3 Pill) -->
 <a href="./A_Basic_File_Encryptor.html">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_A_Basic_File_Encryptor-37685e?style=for-the-badge&logoColor=white" alt="Download A Basic File Encryptor" height="42">
+  <img src="./assets/btn-download.svg" alt="Download A Basic File Encryptor" height="44">
 </a>
 
 <p>
@@ -95,7 +95,7 @@ There is nothing to install and no sign-up required. Everything runs inside your
 </table>
 
 * **Lowercase / UPPERCASE Toggle:** Switch hex digest display and export formatting between GNU/Linux lowercase and uppercase in one click.
-* **Static Ambient Interface:** Clean light and dark themes with zero background animations for low CPU/GPU overhead.
+* **Static Material 3 Interface:** Clean light and dark themes with zero background animations for low CPU/GPU overhead.
 
 ---
 

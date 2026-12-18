@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 32" width="186" height="32" role="img" aria-label="100% Local: No Uploads">
+  <style>
+    .bg { fill: #d3e3fd; }
+    .fg { fill: #041e49; font-family: "Roboto", "Roboto Flex", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.2px; }
+    .dot { fill: #0b57d0; }
+    .sep { fill: #0b57d0; opacity: 0.45; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0842a0; }
+      .fg { fill: #d3e3fd; }
+      .dot { fill: #a8c7fa; }
+      .sep { fill: #a8c7fa; opacity: 0.55; }
+    }
+  </style>
+  <rect class="bg" x="0" y="0" width="186" height="32" rx="16" ry="16"/>
+  <circle class="dot" cx="16" cy="16" r="4"/>
+  <text class="fg" x="28" y="20">100% Local</text>
+  <circle class="sep" cx="99" cy="16" r="1.5"/>
+  <text class="fg" x="107" y="20">No Uploads</text>
+</svg>

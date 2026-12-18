@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 198 32" width="198" height="32" role="img" aria-label="Single HTML: Offline Ready">
+  <style>
+    .bg { fill: #edf2fa; }
+    .fg { fill: #1f1f1f; font-family: "Roboto", "Roboto Flex", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.2px; }
+    .icon { fill: none; stroke: #444746; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+    .sep { fill: #444746; opacity: 0.45; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #282a2f; }
+      .fg { fill: #e2e2e9; }
+      .icon { stroke: #c4c6d0; }
+      .sep { fill: #c4c6d0; opacity: 0.5; }
+    }
+  </style>
+  <rect class="bg" x="0" y="0" width="198" height="32" rx="16" ry="16"/>
+  <path class="icon" d="M13 10h6l3 3v9H13z"/>
+  <path class="icon" d="M19 10v3h3"/>
+  <text class="fg" x="29" y="20">Single HTML</text>
+  <circle class="sep" cx="105" cy="16" r="1.5"/>
+  <text class="fg" x="113" y="20">Offline Ready</text>
+</svg>

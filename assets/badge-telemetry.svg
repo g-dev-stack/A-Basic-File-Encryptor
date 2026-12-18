@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218 32" width="218" height="32" role="img" aria-label="Zero Telemetry: CSP Enforced">
+  <style>
+    .bg { fill: #d8e3f8; }
+    .fg { fill: #111c2b; font-family: "Roboto", "Roboto Flex", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.2px; }
+    .icon { fill: none; stroke: #0b57d0; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .sep { fill: #545f70; opacity: 0.5; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #283548; }
+      .fg { fill: #d8e3f8; }
+      .icon { stroke: #a8c7fa; }
+      .sep { fill: #bbc7db; opacity: 0.55; }
+    }
+  </style>
+  <rect class="bg" x="0" y="0" width="218" height="32" rx="16" ry="16"/>
+  <path class="icon" d="M16 9.5l5 2v4c0 3-2.1 5.4-5 6.5-2.9-1.1-5-3.5-5-6.5v-4l5-2z"/>
+  <text class="fg" x="28" y="20">Zero Telemetry</text>
+  <circle class="sep" cx="118" cy="16" r="1.5"/>
+  <text class="fg" x="126" y="20">CSP Enforced</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 44" width="284" height="44" role="img" aria-label="Download A Basic File Encryptor">
+  <style>
+    .bg { fill: #0b57d0; }
+    .fg { fill: #ffffff; font-family: "Roboto", "Roboto Flex", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; font-size: 14px; font-weight: 500; letter-spacing: 0.1px; }
+    .icon { fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #a8c7fa; }
+      .fg { fill: #062e6f; }
+      .icon { stroke: #062e6f; }
+    }
+  </style>
+  <rect class="bg" x="0" y="0" width="284" height="44" rx="22" ry="22"/>
+  <path class="icon" d="M31 15v10"/>
+  <path class="icon" d="M26.5 20.5L31 25l4.5-4.5"/>
+  <path class="icon" d="M24 28h14"/>
+  <text class="fg" x="48" y="27">Download A Basic File Encryptor</text>
+</svg>
